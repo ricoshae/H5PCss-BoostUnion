@@ -1,0 +1,33 @@
+.h5p-accordion .h5p-panel-title {
+background-color: #f2cc8f;
+font-size: medium;
+}
+
+.h5p-accordion .h5p-panel-content {
+    padding: 20px !important;
+}
+
+.h5p-no-frame > .h5p-accordion {
+border-radius:10px;
+}
+
+.h5p-joubelui-button {
+background-color:#3e405b;
+}
+
+.h5p-joubelui-button:hover, .h5p-joubelui-button:active,.h5p-joubelui-button:focus {
+background-color:#3e405bd6;
+}
+
+.questionset
+{
+border: 1px solid #ddd;
+border-left: 4px solid #3e405b;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.h5p-question-feedback
+{
+color:#3e405bd6;
+}
